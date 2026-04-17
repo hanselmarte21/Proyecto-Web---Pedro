@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SportZone - Noticias Deportivas</title>
+  <meta name="description" content="Tu portal de noticias deportivas: NBA, Futbol, Beisbol y mas. Hecho por Hansel Marte desde Republica Dominicana.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='14' fill='%23e53e3e'/><text y='70' x='50' text-anchor='middle' font-size='48' font-family='Arial' font-weight='bold' fill='white'>SZ</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="sitename">Sport<span>Zone</span></div>
+    <div class="tagline">Tu portal de noticias deportivas</div>
+  </div>
+  <nav>
+    <div class="container">
+      <ul>
+        <li><a href="index.html" class="activo">Inicio</a></li>
+        <li><a href="#baloncesto">Baloncesto</a></li>
+        <li><a href="#futbol">Futbol</a></li>
+        <li><a href="#beisbol">Beisbol</a></li>
+        <li><a href="#top10">Top 10</a></li>
+        <li><a href="quiensoy.html">Quien Soy</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <div class="hero">
+    <div class="container">
+      <span class="hero-badge">Noticia del Dia</span>
+      <h2>LeBron James lidera a los Lakers a la final del Oeste</h2>
+      <p>Con 35 puntos, 10 rebotes y 8 asistencias, LeBron elimino a los Thunder en un partido historico. Los Lakers avanzan a la final de la Conferencia Oeste.</p>
+      <a href="#baloncesto" class="btn">Ver mas noticias</a>
+    </div>
+  </div>
+
+  <section id="baloncesto">
+    <div class="container">
+      <h2>Baloncesto</h2>
+      <div class="grid">
+
+        <div class="card" id="art-lakers">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/23/Orlando_Magic_vs._Milwaukee_Bucks_December_2024_22_%28in-game_action%29.jpg" alt="Partido NBA" onerror="this.src='https://placehold.co/600x300/1a1a2e/e53e3e?text=NBA+Playoffs'">
+          <div class="card-body">
+            <span class="tag">NBA · Playoffs</span>
+            <h3>Lakers vs Thunder: Batalla epica en el Crypto.com Arena</h3>
+            <p>LeBron y sus companeros superaron cada adversidad para avanzar a la final de conferencia.</p>
+            <ul>
+              <li>LeBron James: 35 pts · 10 reb · 8 ast</li>
+              <li>Anthony Davis: 28 pts · 14 reb</li>
+              <li>Resultado: Lakers 112 – Thunder 104</li>
+            </ul>
+            <button class="leer-mas-btn" onclick="toggleExtra(this)">Leer mas <span class="arrow">&#8594;</span></button>
+            <div class="extra-content">
+              El partido disputado en el Crypto.com Arena fue uno de los mas emocionantes de los playoffs. LeBron James demostro por que sigue siendo el mejor del mundo con una actuacion monumental en el cuarto periodo, anotando 14 de los ultimos 18 puntos de los Lakers.
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="art-draft">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/2006_NBA_Draft.jpg" alt="NBA Draft" onerror="this.src='https://placehold.co/600x300/1a1a2e/e53e3e?text=NBA+Draft+2026'">
+          <div class="card-body">
+            <span class="tag">NBA Draft 2026</span>
+            <h3>Los 5 prospectos mas prometedores del NBA Draft 2026</h3>
+            <p>Quien sera la primera seleccion global? Estos jovenes talentos estan listos para revolucionar la liga.</p>
+            <ul>
+              <li>Victor Wembanyama Jr. – Francia</li>
+              <li>Carlos Santana – Republica Dominicana</li>
+              <li>Kai Johnson – Estados Unidos</li>
+            </ul>
+            <button class="leer-mas-btn" onclick="toggleExtra(this)">Leer mas <span class="arrow">&#8594;</span></button>
+            <div class="extra-content">
+              El Draft 2026 promete ser uno de los mas talentosos de la ultima decada. Los scouts de todos los equipos de la NBA coinciden: hay una generacion de jovenes que cambiaran el juego por completo.
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="art-dominicana">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/2014_FIBA_Basketball_World_Cup_Croatia_vs_Philippines_%283%29.jpg" alt="Seleccion Dominicana" onerror="this.src='https://placehold.co/600x300/1a1a2e/e53e3e?text=FIBA+Dominicana'">
+          <div class="card-body">
+            <span class="tag">FIBA · Seleccion Nacional</span>
+            <h3>Dominicana brilla en el preolimpico de baloncesto FIBA</h3>
+            <p>La seleccion dominicana sigue demostrando su talento frente a las grandes potencias del baloncesto mundial.</p>
+            <button class="leer-mas-btn" onclick="toggleExtra(this)">Leer mas <span class="arrow">&#8594;</span></button>
+            <div class="extra-content">
+              La Seleccion Nacional sorprendio al mundo con victorias consecutivas ante equipos de primer nivel. Los fanáticos dominicanos llenaron las redes sociales de orgullo y apoyo.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="top10">
+    <div class="container">
+      <h2>Top 10 Mejores Jugadores NBA 2026</h2>
+      <ol class="ranking">
+        <li><strong>LeBron James</strong> – Los Angeles Lakers</li>
+        <li><strong>Giannis Antetokounmpo</strong> – Milwaukee Bucks</li>
+        <li><strong>Luka Doncic</strong> – Dallas Mavericks</li>
+        <li><strong>Nikola Jokic</strong> – Denver Nuggets</li>
+        <li><strong>Joel Embiid</strong> – Philadelphia 76ers</li>
+        <li><strong>Stephen Curry</strong> – Golden State Warriors</li>
+        <li><strong>Kevin Durant</strong> – Phoenix Suns</li>
+        <li><strong>Jayson Tatum</strong> – Boston Celtics</li>
+        <li><strong>Damian Lillard</strong> – Milwaukee Bucks</li>
+        <li><strong>Anthony Davis</strong> – Los Angeles Lakers</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="futbol">
+    <div class="container">
+      <h2>Futbol</h2>
+      <div class="grid">
+
+        <div class="card" id="art-real">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/RMDvsBAR_UCL_SF_1.jpg" alt="El Clasico" onerror="this.src='https://placehold.co/600x300/1a1a2e/e53e3e?text=Champions+League'">
+          <div class="card-body">
+            <span class="tag">Champions League</span>
+            <h3>Real Madrid vs Barcelona: El Clasico mas emocionante de la historia</h3>
+            <p>Un gol de Mbappe en el minuto 90+3 hizo estallar el Bernabeu. Real Madrid 2 – Barcelona 1.</p>
+            <button class="leer-mas-btn" onclick="toggleExtra(this)">Leer mas <span class="arrow">&#8594;</span></button>
+            <div class="extra-content">
+              Kylian Mbappe, en su segunda temporada con el Real Madrid, anoto un golpe de cabeza perfecto en el tiempo anadido que dejo sin palabras a millones de aficionados en todo el mundo.
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="art-dom-fut">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/40/Soccer-263716_1920.jpg" alt="Liga Dominicana" onerror="this.src='https://placehold.co/600x300/1a1a2e/e53e3e?text=Liga+Dominicana'">
+          <div class="card-body">
+            <span class="tag">Liga Dominicana</span>
+            <h3>La Liga Dominicana de Futbol sigue creciendo con nuevos talentos</h3>
+            <p>Jovenes jugadores dominicanos atraen la atencion de scouts internacionales gracias a su rendimiento en la liga nacional.</p>
+            <button class="leer-mas-btn" onclick="toggleExtra(this)">Leer mas <span class="arrow">&#8594;</span></button>
+            <div class="extra-content">
+              Varios jugadores menores de 20 anos ya estan en el radar de clubes europeos de segunda y primera division. Las academias de futbol del pais estan apostando fuerte por la formacion tecnica desde temprana edad.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="beisbol">
+    <div class="container">
+      <h2>Beisbol</h2>
+      <div class="grid">
+
+        <div class="card" id="art-mlb">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/MLB_game.JPG" alt="MLB Dominicanos" onerror="this.src='https://placehold.co/600x300/1a1a2e/e53e3e?text=MLB+2026'">
+          <div class="card-body">
+            <span class="tag">MLB 2026</span>
+            <h3>Los dominicanos que dominan la MLB en la temporada 2026</h3>
+            <p>La Republica Dominicana sigue siendo la mayor exportadora de talento beisbolistico del mundo.</p>
+            <ul>
+              <li>Juan Soto – New York Mets</li>
+              <li>Ronald Acuna Jr. – Atlanta Braves</li>
+              <li>Vladimir Guerrero Jr. – Toronto Blue Jays</li>
+            </ul>
+            <button class="leer-mas-btn" onclick="toggleExtra(this)">Leer mas <span class="arrow">&#8594;</span></button>
+            <div class="extra-content">
+              Juan Soto lidera el beisbol en OPS con .985, mientras que Vladimir Guerrero Jr. ya tiene 28 cuadrangulares en la primera mitad de la temporada.
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="art-aguilas">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Aaron_Bates_playing_for_Team_Puerto_Rico_at_the_2013_Caribbean_Series.JPG" alt="Aguilas Cibaenas" onerror="this.src='https://placehold.co/600x300/1a1a2e/e53e3e?text=Serie+del+Caribe'">
+          <div class="card-body">
+            <span class="tag">Liga Invernal</span>
+            <h3>Las Aguilas Cibaenas conquistan la Serie del Caribe 2026</h3>
+            <p>El equipo mas ganador del beisbol dominicano anadio otro titulo historico a su palmares.</p>
+            <button class="leer-mas-btn" onclick="toggleExtra(this)">Leer mas <span class="arrow">&#8594;</span></button>
+            <div class="extra-content">
+              Las Aguilas Cibaenas se coronaron campeonas de la Serie del Caribe 2026 celebrada en Puerto Rico. El equipo de Santiago domino de principio a fin con pitcheo excepcional y poderoso ataque ofensivo.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Todas las Categorias</h2>
+      <ul class="cats">
+        <li>Baloncesto – NBA, FIBA, Liga Nacional</li>
+        <li>Futbol – Champions, La Liga, Liga Dominicana</li>
+        <li>Beisbol – MLB, Serie del Caribe, Liga Invernal</li>
+        <li>Boxeo – Peleas mundiales y titulos WBA</li>
+        <li>Natacion y Atletismo</li>
+        <li>Tenis – Grand Slam y ATP Tour</li>
+        <li>Pesas y Lucha – Juegos Panamericanos</li>
+        <li>Deportes Extremos – BMX, Skate, Surf</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>SportZone</h4>
+        <p>Tu fuente de noticias deportivas. Hecho con pasion por el deporte.</p>
+      </div>
+      <div>
+        <h4>Navegacion</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="#baloncesto">Baloncesto</a></li>
+          <li><a href="#futbol">Futbol</a></li>
+          <li><a href="#beisbol">Beisbol</a></li>
+          <li><a href="quiensoy.html">Quien Soy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>sportzone@mail.com</p>
+        <p>Santo Domingo, Rep. Dominicana</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 SportZone &mdash; Creado por <strong>Hansel Rafael Marte Rivera</strong> &middot; Politecnico Madre Rafaela Ybarra
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleExtra(btn) {
+  var extra = btn.nextElementSibling;
+  var isOpen = extra.classList.contains('visible');
+  extra.classList.toggle('visible', !isOpen);
+  btn.classList.toggle('open', !isOpen);
+  btn.childNodes[0].textContent = isOpen ? 'Leer mas ' : 'Leer menos ';
+  btn.querySelector('.arrow').innerHTML = isOpen ? '&#8594;' : '&#8595;';
+}
+</script>
+
+</body>
+</html>
